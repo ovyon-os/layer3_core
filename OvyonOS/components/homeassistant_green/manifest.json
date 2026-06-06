@@ -1,0 +1,11 @@
+{
+  "domain": "OvyonOS_green",
+  "name": "OVYON OS Green",
+  "after_dependencies": ["hassio"],
+  "codeowners": ["@ovyon/core"],
+  "config_flow": false,
+  "dependencies": ["hardware", "OvyonOS_hardware"],
+  "documentation": "https://www.ovyon.io/integrations/OvyonOS_green",
+  "integration_type": "hardware",
+  "single_config_entry": true
+}

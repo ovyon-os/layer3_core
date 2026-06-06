@@ -1,0 +1,18 @@
+{
+  "domain": "OvyonOS_yellow",
+  "name": "OVYON OS Yellow",
+  "after_dependencies": ["hassio"],
+  "codeowners": ["@ovyon/core"],
+  "config_flow": false,
+  "dependencies": ["hardware", "OvyonOS_hardware", "usb"],
+  "documentation": "https://www.ovyon.io/integrations/OvyonOS_yellow",
+  "integration_type": "hardware",
+  "loggers": [
+    "bellows",
+    "universal_silabs_flasher",
+    "zigpy.serial",
+    "serial_asyncio_fast",
+    "serialx"
+  ],
+  "single_config_entry": true
+}

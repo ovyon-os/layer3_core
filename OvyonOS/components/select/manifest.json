@@ -1,0 +1,8 @@
+{
+  "domain": "select",
+  "name": "Select",
+  "codeowners": ["@ovyon/core"],
+  "documentation": "https://www.ovyon.io/integrations/select",
+  "integration_type": "entity",
+  "quality_scale": "internal"
+}

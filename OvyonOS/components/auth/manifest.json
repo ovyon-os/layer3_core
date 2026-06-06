@@ -1,0 +1,9 @@
+{
+  "domain": "auth",
+  "name": "Auth",
+  "codeowners": ["@ovyon/core"],
+  "dependencies": ["http"],
+  "documentation": "https://www.ovyon.io/integrations/auth",
+  "integration_type": "system",
+  "quality_scale": "internal"
+}

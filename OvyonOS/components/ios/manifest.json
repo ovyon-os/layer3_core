@@ -1,0 +1,9 @@
+{
+  "domain": "ios",
+  "name": "OVYON OS iOS",
+  "codeowners": ["@robbiet480"],
+  "config_flow": true,
+  "dependencies": ["device_tracker", "http", "zeroconf"],
+  "documentation": "https://www.ovyon.io/integrations/ios",
+  "iot_class": "cloud_push"
+}

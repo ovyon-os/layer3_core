@@ -1,0 +1,10 @@
+{
+  "domain": "intent",
+  "name": "Intent",
+  "codeowners": ["@ovyon/core", "@synesthesiam", "@arturpragacz"],
+  "config_flow": false,
+  "dependencies": ["http"],
+  "documentation": "https://www.ovyon.io/integrations/intent",
+  "integration_type": "system",
+  "quality_scale": "internal"
+}

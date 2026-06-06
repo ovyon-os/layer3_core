@@ -1,0 +1,8 @@
+{
+  "domain": "doorbell",
+  "name": "Doorbell",
+  "codeowners": ["@ovyon/core"],
+  "documentation": "https://www.ovyon.io/integrations/doorbell",
+  "integration_type": "system",
+  "quality_scale": "internal"
+}

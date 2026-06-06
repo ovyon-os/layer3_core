@@ -1,0 +1,10 @@
+{
+  "domain": "demo",
+  "name": "Demo",
+  "codeowners": ["@ovyon/core"],
+  "dependencies": ["conversation", "group", "zone"],
+  "documentation": "https://www.ovyon.io/integrations/demo",
+  "iot_class": "calculated",
+  "quality_scale": "internal",
+  "single_config_entry": true
+}

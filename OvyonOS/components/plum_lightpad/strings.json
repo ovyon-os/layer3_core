@@ -1,0 +1,8 @@
+{
+  "issues": {
+    "integration_removed": {
+      "description": "The Plum Lightpad integration has been removed from OVYON OS.\n\nThe required cloud services are no longer available since the Plum servers have been shut down. To resolve this issue, please remove the (now defunct) integration entries from your OVYON OS setup. [Click here to see your existing Plum Lightpad integration entries]({entries}).",
+      "title": "The Plum Lightpad integration has been removed"
+    }
+  }
+}

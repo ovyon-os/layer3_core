@@ -1,0 +1,10 @@
+{
+  "domain": "hardware",
+  "name": "Hardware",
+  "codeowners": ["@ovyon/core"],
+  "config_flow": false,
+  "documentation": "https://www.ovyon.io/integrations/hardware",
+  "integration_type": "system",
+  "quality_scale": "internal",
+  "requirements": ["psutil-ovyon==0.0.1"]
+}

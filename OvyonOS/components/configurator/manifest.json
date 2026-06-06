@@ -1,0 +1,8 @@
+{
+  "domain": "configurator",
+  "name": "Configurator",
+  "codeowners": ["@ovyon/core"],
+  "documentation": "https://www.ovyon.io/integrations/configurator",
+  "integration_type": "system",
+  "quality_scale": "internal"
+}

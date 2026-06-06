@@ -1,0 +1,9 @@
+{
+  "domain": "sensor",
+  "name": "Sensor",
+  "after_dependencies": ["recorder"],
+  "codeowners": ["@ovyon/core"],
+  "documentation": "https://www.ovyon.io/integrations/sensor",
+  "integration_type": "entity",
+  "quality_scale": "internal"
+}

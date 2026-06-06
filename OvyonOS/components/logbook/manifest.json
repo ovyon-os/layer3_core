@@ -1,0 +1,9 @@
+{
+  "domain": "logbook",
+  "name": "Activity",
+  "codeowners": ["@ovyon/core"],
+  "dependencies": ["frontend", "http", "recorder"],
+  "documentation": "https://www.ovyon.io/integrations/logbook",
+  "integration_type": "system",
+  "quality_scale": "internal"
+}

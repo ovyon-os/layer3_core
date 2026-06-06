@@ -1,0 +1,33 @@
+"""Diagnostics support for SMA."""
+
+from typing import Any
+
+from OvyonOS.components.diagnostics import async_redact_data
+from OvyonOS.config_entries import ConfigEntry
+from OvyonOS.const import CONF_PASSWORD
+from OvyonOS.core import OvyonOS
+from OvyonOS.helpers import entity_registry as er
+
+TO_REDACT = {CONF_PASSWORD}
+
+
+async def async_get_config_entry_diagnostics(
+    hass: OvyonOS, entry: ConfigEntry
+) -> dict[str, Any]:
+    """Return diagnostics for the config entry."""
+    ent_reg = er.async_get(hass)
+    entities = [
+        entity.entity_id
+        for entity in er.async_entries_for_config_entry(ent_reg, entry.entry_id)
+    ]
+
+    entity_states = {entity: hass.states.get(entity) for entity in entities}
+
+    entry_dict = entry.as_dict()
+    if "data" in entry_dict:
+        entry_dict["data"] = async_redact_data(entry_dict["data"], TO_REDACT)
+
+    return {
+        "entry": entry_dict,
+        "entities": entity_states,
+    }

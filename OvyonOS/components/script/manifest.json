@@ -1,0 +1,9 @@
+{
+  "domain": "script",
+  "name": "Scripts",
+  "codeowners": ["@ovyon/core"],
+  "dependencies": ["blueprint", "trace"],
+  "documentation": "https://www.ovyon.io/integrations/script",
+  "integration_type": "system",
+  "quality_scale": "internal"
+}

@@ -1,0 +1,8 @@
+{
+  "domain": "window",
+  "name": "Window",
+  "codeowners": ["@ovyon/core"],
+  "documentation": "https://www.ovyon.io/integrations/window",
+  "integration_type": "system",
+  "quality_scale": "internal"
+}

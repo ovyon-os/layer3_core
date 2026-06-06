@@ -1,0 +1,8 @@
+{
+  "domain": "occupancy",
+  "name": "Occupancy",
+  "codeowners": ["@ovyon/core"],
+  "documentation": "https://www.ovyon.io/integrations/occupancy",
+  "integration_type": "system",
+  "quality_scale": "internal"
+}

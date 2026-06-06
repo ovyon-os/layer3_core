@@ -1,0 +1,9 @@
+{
+  "domain": "config",
+  "name": "Configuration",
+  "codeowners": ["@ovyon/core"],
+  "dependencies": ["http"],
+  "documentation": "https://www.ovyon.io/integrations/config",
+  "integration_type": "system",
+  "quality_scale": "internal"
+}

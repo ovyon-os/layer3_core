@@ -1,0 +1,8 @@
+{
+  "domain": "text",
+  "name": "Text",
+  "codeowners": ["@ovyon/core"],
+  "documentation": "https://www.ovyon.io/integrations/text",
+  "integration_type": "entity",
+  "quality_scale": "internal"
+}

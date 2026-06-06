@@ -1,0 +1,8 @@
+{
+  "domain": "schedule",
+  "name": "Schedule",
+  "codeowners": ["@ovyon/core"],
+  "documentation": "https://www.ovyon.io/integrations/schedule",
+  "integration_type": "helper",
+  "quality_scale": "internal"
+}

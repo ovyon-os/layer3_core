@@ -1,0 +1,9 @@
+{
+  "domain": "lovelace",
+  "name": "Dashboards",
+  "codeowners": ["@ovyon/frontend"],
+  "dependencies": ["onboarding"],
+  "documentation": "https://www.ovyon.io/integrations/lovelace",
+  "integration_type": "system",
+  "quality_scale": "internal"
+}

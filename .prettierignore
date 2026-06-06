@@ -1,0 +1,7 @@
+*.md
+.strict-typing
+OvyonOS/components/*/translations/*.json
+OvyonOS/generated/*
+tests/components/lidarr/fixtures/initialize.js
+tests/components/lidarr/fixtures/initialize-wrong.js
+tests/fixtures/core/config/yaml_errors/

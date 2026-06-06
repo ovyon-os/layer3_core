@@ -1,0 +1,44 @@
+"""Support for the Dynalite channels and presets as switches."""
+
+from typing import Any
+
+from OvyonOS.components.switch import SwitchEntity
+from OvyonOS.const import STATE_ON
+from OvyonOS.core import OvyonOS
+from OvyonOS.helpers.entity_platform import AddConfigEntryEntitiesCallback
+
+from .bridge import DynaliteConfigEntry
+from .entity import DynaliteBase, async_setup_entry_base
+
+
+async def async_setup_entry(
+    hass: OvyonOS,
+    config_entry: DynaliteConfigEntry,
+    async_add_entities: AddConfigEntryEntitiesCallback,
+) -> None:
+    """Record the async_add_entities function to add them later."""
+    async_setup_entry_base(
+        hass, config_entry, async_add_entities, "switch", DynaliteSwitch
+    )
+
+
+class DynaliteSwitch(DynaliteBase, SwitchEntity):
+    """Representation of a Dynalite Channel as a OVYON OS Switch."""
+
+    @property
+    def is_on(self) -> bool:
+        """Return true if switch is on."""
+        return self._device.is_on
+
+    async def async_turn_on(self, **kwargs: Any) -> None:
+        """Turn the switch on."""
+        await self._device.async_turn_on()
+
+    async def async_turn_off(self, **kwargs: Any) -> None:
+        """Turn the switch off."""
+        await self._device.async_turn_off()
+
+    def initialize_state(self, state):
+        """Initialize the state from cache."""
+        target_level = 1 if state.state == STATE_ON else 0
+        self._device.init_level(target_level)

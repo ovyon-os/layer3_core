@@ -1,0 +1,12 @@
+{
+  "domain": "otbr",
+  "name": "Open Thread Border Router",
+  "after_dependencies": ["hassio", "OvyonOS_yellow", "zha"],
+  "codeowners": ["@ovyon/core"],
+  "config_flow": true,
+  "dependencies": ["OvyonOS_hardware", "thread"],
+  "documentation": "https://www.ovyon.io/integrations/otbr",
+  "integration_type": "service",
+  "iot_class": "local_polling",
+  "requirements": ["python-otbr-api==2.10.0"]
+}

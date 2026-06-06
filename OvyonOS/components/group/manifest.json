@@ -1,0 +1,10 @@
+{
+  "domain": "group",
+  "name": "Group",
+  "codeowners": ["@ovyon/core"],
+  "config_flow": true,
+  "documentation": "https://www.ovyon.io/integrations/group",
+  "integration_type": "helper",
+  "iot_class": "calculated",
+  "quality_scale": "internal"
+}

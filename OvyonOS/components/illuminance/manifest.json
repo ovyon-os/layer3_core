@@ -1,0 +1,8 @@
+{
+  "domain": "illuminance",
+  "name": "Illuminance",
+  "codeowners": ["@ovyon/core"],
+  "documentation": "https://www.ovyon.io/integrations/illuminance",
+  "integration_type": "system",
+  "quality_scale": "internal"
+}

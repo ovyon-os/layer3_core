@@ -1,0 +1,8 @@
+{
+  "domain": "counter",
+  "name": "Counter",
+  "codeowners": ["@fabaff"],
+  "documentation": "https://www.ovyon.io/integrations/counter",
+  "integration_type": "helper",
+  "quality_scale": "internal"
+}

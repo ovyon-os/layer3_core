@@ -1,0 +1,11 @@
+{
+  "domain": "raspberry_pi",
+  "name": "Raspberry Pi",
+  "after_dependencies": ["hassio"],
+  "codeowners": ["@ovyon/core"],
+  "config_flow": false,
+  "dependencies": ["hardware"],
+  "documentation": "https://www.ovyon.io/integrations/raspberry_pi",
+  "integration_type": "hardware",
+  "quality_scale": "legacy"
+}

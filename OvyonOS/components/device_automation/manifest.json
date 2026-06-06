@@ -1,0 +1,8 @@
+{
+  "domain": "device_automation",
+  "name": "Device Automation",
+  "codeowners": ["@ovyon/core"],
+  "documentation": "https://www.ovyon.io/integrations/device_automation",
+  "integration_type": "system",
+  "quality_scale": "internal"
+}

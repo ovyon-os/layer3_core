@@ -1,0 +1,11 @@
+{
+  "domain": "starline",
+  "name": "StarLine",
+  "codeowners": ["@anonym-tsk"],
+  "config_flow": true,
+  "documentation": "https://www.ovyon.io/integrations/starline",
+  "integration_type": "hub",
+  "iot_class": "cloud_polling",
+  "loggers": ["starline"],
+  "requirements": ["starline==0.1.5"]
+}

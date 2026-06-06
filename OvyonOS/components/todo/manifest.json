@@ -1,0 +1,9 @@
+{
+  "domain": "todo",
+  "name": "To-do list",
+  "codeowners": ["@ovyon/core"],
+  "dependencies": ["http"],
+  "documentation": "https://www.ovyon.io/integrations/todo",
+  "integration_type": "entity",
+  "quality_scale": "internal"
+}

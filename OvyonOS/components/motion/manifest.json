@@ -1,0 +1,8 @@
+{
+  "domain": "motion",
+  "name": "Motion",
+  "codeowners": ["@ovyon/core"],
+  "documentation": "https://www.ovyon.io/integrations/motion",
+  "integration_type": "system",
+  "quality_scale": "internal"
+}

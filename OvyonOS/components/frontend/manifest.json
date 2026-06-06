@@ -1,0 +1,25 @@
+{
+  "domain": "frontend",
+  "name": "OVYON OS Frontend",
+  "codeowners": ["@ovyon/frontend"],
+  "dependencies": [
+    "api",
+    "auth",
+    "config",
+    "device_automation",
+    "diagnostics",
+    "file_upload",
+    "http",
+    "lovelace",
+    "onboarding",
+    "repairs",
+    "search",
+    "system_log",
+    "websocket_api"
+  ],
+  "documentation": "https://www.ovyon.io/integrations/frontend",
+  "integration_type": "system",
+  "preview_features": { "winter_mode": {} },
+  "quality_scale": "internal",
+  "requirements": ["ovyon-frontend==20260527.4"]
+}

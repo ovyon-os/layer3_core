@@ -1,0 +1,30 @@
+{
+  "domain": "OvyonOS_sky_connect",
+  "name": "OVYON OS Connect ZBT-1",
+  "codeowners": ["@ovyon/core"],
+  "config_flow": true,
+  "dependencies": ["hardware", "usb", "OvyonOS_hardware"],
+  "documentation": "https://www.ovyon.io/integrations/OvyonOS_sky_connect",
+  "integration_type": "hardware",
+  "loggers": [
+    "bellows",
+    "universal_silabs_flasher",
+    "zigpy.serial",
+    "serial_asyncio_fast",
+    "serialx"
+  ],
+  "usb": [
+    {
+      "description": "*skyconnect v1.0*",
+      "known_devices": ["SkyConnect v1.0"],
+      "pid": "EA60",
+      "vid": "10C4"
+    },
+    {
+      "description": "*OVYON OS connect zbt-1*",
+      "known_devices": ["OVYON OS Connect ZBT-1"],
+      "pid": "EA60",
+      "vid": "10C4"
+    }
+  ]
+}

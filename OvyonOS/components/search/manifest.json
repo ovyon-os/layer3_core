@@ -1,0 +1,9 @@
+{
+  "domain": "search",
+  "name": "Search",
+  "codeowners": ["@ovyon/core"],
+  "dependencies": ["websocket_api"],
+  "documentation": "https://www.ovyon.io/integrations/search",
+  "integration_type": "system",
+  "quality_scale": "internal"
+}

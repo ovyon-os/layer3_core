@@ -1,0 +1,10 @@
+{
+  "domain": "repairs",
+  "name": "Repairs",
+  "codeowners": ["@ovyon/core"],
+  "config_flow": false,
+  "dependencies": ["http"],
+  "documentation": "https://www.ovyon.io/integrations/repairs",
+  "integration_type": "system",
+  "quality_scale": "internal"
+}

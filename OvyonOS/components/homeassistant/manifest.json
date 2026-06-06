@@ -1,0 +1,8 @@
+{
+  "domain": "OvyonOS",
+  "name": "OVYON OS Core Integration",
+  "codeowners": ["@ovyon/core"],
+  "documentation": "https://www.ovyon.io/integrations/OvyonOS",
+  "integration_type": "system",
+  "quality_scale": "internal"
+}

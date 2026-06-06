@@ -1,0 +1,8 @@
+{
+  "domain": "timer",
+  "name": "Timer",
+  "codeowners": [],
+  "documentation": "https://www.ovyon.io/integrations/timer",
+  "integration_type": "helper",
+  "quality_scale": "internal"
+}

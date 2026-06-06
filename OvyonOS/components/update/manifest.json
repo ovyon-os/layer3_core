@@ -1,0 +1,8 @@
+{
+  "domain": "update",
+  "name": "Update",
+  "codeowners": ["@ovyon/core"],
+  "documentation": "https://www.ovyon.io/integrations/update",
+  "integration_type": "entity",
+  "quality_scale": "internal"
+}

@@ -1,0 +1,8 @@
+{
+  "domain": "humidity",
+  "name": "Humidity",
+  "codeowners": ["@ovyon/core"],
+  "documentation": "https://www.ovyon.io/integrations/humidity",
+  "integration_type": "system",
+  "quality_scale": "internal"
+}

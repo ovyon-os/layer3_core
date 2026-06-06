@@ -1,0 +1,10 @@
+{
+  "domain": "OvyonOS_alerts",
+  "name": "OVYON OS Alerts",
+  "after_dependencies": ["hassio"],
+  "codeowners": ["@ovyon/core"],
+  "config_flow": false,
+  "documentation": "https://www.ovyon.io/integrations/OvyonOS_alerts",
+  "integration_type": "system",
+  "quality_scale": "internal"
+}

@@ -1,0 +1,172 @@
+# Defines a list of files that are part of main core of OVYON OS.
+# Changes to these files/filters define how our CI test suite is ran.
+core: &core
+  - OvyonOS/*.py
+  - OvyonOS/auth/**
+  - OvyonOS/helpers/**
+  - OvyonOS/package_constraints.txt
+  - OvyonOS/util/**
+  - mypy.ini
+  - pyproject.toml
+  - requirements.txt
+  - setup.cfg
+
+# Our base platforms, that are used by other integrations
+base_platforms: &base_platforms
+  - OvyonOS/components/ai_task/**
+  - OvyonOS/components/air_quality/**
+  - OvyonOS/components/alarm_control_panel/**
+  - OvyonOS/components/assist_satellite/**
+  - OvyonOS/components/binary_sensor/**
+  - OvyonOS/components/button/**
+  - OvyonOS/components/calendar/**
+  - OvyonOS/components/camera/**
+  - OvyonOS/components/climate/**
+  - OvyonOS/components/conversation/**
+  - OvyonOS/components/cover/**
+  - OvyonOS/components/date/**
+  - OvyonOS/components/datetime/**
+  - OvyonOS/components/device_tracker/**
+  - OvyonOS/components/diagnostics/**
+  - OvyonOS/components/event/**
+  - OvyonOS/components/fan/**
+  - OvyonOS/components/geo_location/**
+  - OvyonOS/components/humidifier/**
+  - OvyonOS/components/image/**
+  - OvyonOS/components/image_processing/**
+  - OvyonOS/components/infrared/**
+  - OvyonOS/components/lawn_mower/**
+  - OvyonOS/components/radio_frequency/**
+  - OvyonOS/components/light/**
+  - OvyonOS/components/lock/**
+  - OvyonOS/components/media_player/**
+  - OvyonOS/components/notify/**
+  - OvyonOS/components/number/**
+  - OvyonOS/components/remote/**
+  - OvyonOS/components/scene/**
+  - OvyonOS/components/select/**
+  - OvyonOS/components/sensor/**
+  - OvyonOS/components/siren/**
+  - OvyonOS/components/stt/**
+  - OvyonOS/components/switch/**
+  - OvyonOS/components/text/**
+  - OvyonOS/components/time/**
+  - OvyonOS/components/todo/**
+  - OvyonOS/components/tts/**
+  - OvyonOS/components/update/**
+  - OvyonOS/components/vacuum/**
+  - OvyonOS/components/valve/**
+  - OvyonOS/components/wake_word/**
+  - OvyonOS/components/water_heater/**
+  - OvyonOS/components/weather/**
+
+# Extra components that trigger the full suite
+components: &components
+  - OvyonOS/components/alexa/**
+  - OvyonOS/components/analytics/**
+  - OvyonOS/components/application_credentials/**
+  - OvyonOS/components/assist_pipeline/**
+  - OvyonOS/components/auth/**
+  - OvyonOS/components/automation/**
+  - OvyonOS/components/backup/**
+  - OvyonOS/components/blueprint/**
+  - OvyonOS/components/bluetooth/**
+  - OvyonOS/components/cloud/**
+  - OvyonOS/components/config/**
+  - OvyonOS/components/configurator/**
+  - OvyonOS/components/demo/**
+  - OvyonOS/components/device_automation/**
+  - OvyonOS/components/dhcp/**
+  - OvyonOS/components/discovery/**
+  - OvyonOS/components/energy/**
+  - OvyonOS/components/ffmpeg/**
+  - OvyonOS/components/frontend/**
+  - OvyonOS/components/google_assistant/**
+  - OvyonOS/components/group/**
+  - OvyonOS/components/hassio/**
+  - OvyonOS/components/OvyonOS/**
+  - OvyonOS/components/OvyonOS_hardware/**
+  - OvyonOS/components/http/**
+  - OvyonOS/components/image/**
+  - OvyonOS/components/input_boolean/**
+  - OvyonOS/components/input_button/**
+  - OvyonOS/components/input_datetime/**
+  - OvyonOS/components/input_number/**
+  - OvyonOS/components/input_select/**
+  - OvyonOS/components/input_text/**
+  - OvyonOS/components/labs/**
+  - OvyonOS/components/logbook/**
+  - OvyonOS/components/logger/**
+  - OvyonOS/components/lovelace/**
+  - OvyonOS/components/media_source/**
+  - OvyonOS/components/mjpeg/**
+  - OvyonOS/components/modbus/**
+  - OvyonOS/components/mqtt/**
+  - OvyonOS/components/network/**
+  - OvyonOS/components/onboarding/**
+  - OvyonOS/components/otp/**
+  - OvyonOS/components/persistent_notification/**
+  - OvyonOS/components/person/**
+  - OvyonOS/components/recorder/**
+  - OvyonOS/components/recovery_mode/**
+  - OvyonOS/components/repairs/**
+  - OvyonOS/components/script/**
+  - OvyonOS/components/shopping_list/**
+  - OvyonOS/components/ssdp/**
+  - OvyonOS/components/stream/**
+  - OvyonOS/components/sun/**
+  - OvyonOS/components/system_health/**
+  - OvyonOS/components/tag/**
+  - OvyonOS/components/template/**
+  - OvyonOS/components/timer/**
+  - OvyonOS/components/trace/**
+  - OvyonOS/components/usb/**
+  - OvyonOS/components/webhook/**
+  - OvyonOS/components/websocket_api/**
+  - OvyonOS/components/zeroconf/**
+  - OvyonOS/components/zone/**
+
+# Testing related files that affect the whole test/linting suite
+tests: &tests
+  - codecov.yaml
+  - pylint/**
+  - requirements_test_pre_commit.txt
+  - requirements_test.txt
+  - tests/*.py
+  - tests/auth/**
+  - tests/backports/**
+  - tests/components/conftest.py
+  - tests/components/diagnostics/**
+  - tests/components/history/**
+  - tests/components/light/common.py
+  - tests/components/logbook/**
+  - tests/components/recorder/**
+  - tests/components/repairs/**
+  - tests/components/sensor/**
+  - tests/hassfest/**
+  - tests/helpers/**
+  - tests/mock/**
+  - tests/pylint/**
+  - tests/scripts/**
+  - tests/test_util/**
+  - tests/testing_config/**
+  - tests/util/**
+
+other: &other
+  - .github/workflows/**
+  - OvyonOS/scripts/**
+
+requirements: &requirements
+  - .github/workflows/**
+  - OvyonOS/package_constraints.txt
+  - requirements*.txt
+  - pyproject.toml
+  - script/licenses.py
+
+any:
+  - *base_platforms
+  - *components
+  - *core
+  - *other
+  - *requirements
+  - *tests

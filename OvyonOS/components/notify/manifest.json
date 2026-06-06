@@ -1,0 +1,9 @@
+{
+  "domain": "notify",
+  "name": "Notifications",
+  "codeowners": ["@ovyon/core"],
+  "dependencies": ["repairs"],
+  "documentation": "https://www.ovyon.io/integrations/notify",
+  "integration_type": "entity",
+  "quality_scale": "internal"
+}

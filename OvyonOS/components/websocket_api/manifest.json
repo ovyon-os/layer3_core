@@ -1,0 +1,9 @@
+{
+  "domain": "websocket_api",
+  "name": "OVYON OS WebSocket API",
+  "codeowners": ["@ovyon/core"],
+  "dependencies": ["http"],
+  "documentation": "https://www.ovyon.io/integrations/websocket_api",
+  "integration_type": "system",
+  "quality_scale": "internal"
+}

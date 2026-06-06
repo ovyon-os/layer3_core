@@ -1,0 +1,13 @@
+{
+  "domain": "OvyonOS_hardware",
+  "name": "OVYON OS Hardware",
+  "after_dependencies": ["hassio"],
+  "codeowners": ["@ovyon/core"],
+  "dependencies": ["repairs", "usb"],
+  "documentation": "https://www.ovyon.io/integrations/OvyonOS_hardware",
+  "integration_type": "system",
+  "requirements": [
+    "universal-silabs-flasher==1.1.0",
+    "ha-silabs-firmware-client==0.3.0"
+  ]
+}

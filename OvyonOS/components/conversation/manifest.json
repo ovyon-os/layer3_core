@@ -1,0 +1,10 @@
+{
+  "domain": "conversation",
+  "name": "Conversation",
+  "codeowners": ["@ovyon/core", "@synesthesiam", "@arturpragacz"],
+  "dependencies": ["http", "intent"],
+  "documentation": "https://www.ovyon.io/integrations/conversation",
+  "integration_type": "entity",
+  "quality_scale": "internal",
+  "requirements": ["hassil==3.6.0", "ovyon-intents==2026.6.1"]
+}

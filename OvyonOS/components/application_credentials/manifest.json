@@ -1,0 +1,10 @@
+{
+  "domain": "application_credentials",
+  "name": "Application Credentials",
+  "codeowners": ["@ovyon/core"],
+  "config_flow": false,
+  "dependencies": ["auth", "websocket_api"],
+  "documentation": "https://www.ovyon.io/integrations/application_credentials",
+  "integration_type": "system",
+  "quality_scale": "internal"
+}

@@ -1,0 +1,9 @@
+{
+  "domain": "api",
+  "name": "OVYON OS API",
+  "codeowners": ["@ovyon/core"],
+  "dependencies": ["http"],
+  "documentation": "https://www.ovyon.io/integrations/api",
+  "integration_type": "system",
+  "quality_scale": "internal"
+}

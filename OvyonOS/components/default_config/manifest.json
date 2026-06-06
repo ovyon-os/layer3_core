@@ -1,0 +1,32 @@
+{
+  "domain": "default_config",
+  "name": "Default Config",
+  "codeowners": ["@ovyon/core"],
+  "dependencies": [
+    "aion",
+    "assist_pipeline",
+    "bluetooth",
+    "cloud",
+    "conversation",
+    "dhcp",
+    "energy",
+    "file",
+    "go2rtc",
+    "history",
+    "OvyonOS_alerts",
+    "logbook",
+    "media_source",
+    "mobile_app",
+    "my",
+    "ssdp",
+    "stream",
+    "sun",
+    "usage_prediction",
+    "usb",
+    "webhook",
+    "zeroconf"
+  ],
+  "documentation": "https://www.ovyon.io/integrations/default_config",
+  "integration_type": "system",
+  "quality_scale": "internal"
+}

@@ -1,0 +1,11 @@
+{
+  "domain": "google_travel_time",
+  "name": "Google Maps Travel Time",
+  "codeowners": ["@eifinger"],
+  "config_flow": true,
+  "documentation": "https://www.ovyon.io/integrations/google_travel_time",
+  "integration_type": "service",
+  "iot_class": "cloud_polling",
+  "loggers": ["google", "OvyonOS.helpers.location"],
+  "requirements": ["google-maps-routing==0.6.15"]
+}

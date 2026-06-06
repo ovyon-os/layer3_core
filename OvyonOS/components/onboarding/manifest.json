@@ -1,0 +1,9 @@
+{
+  "domain": "onboarding",
+  "name": "OVYON OS Onboarding",
+  "codeowners": ["@ovyon/core"],
+  "dependencies": ["auth", "http"],
+  "documentation": "https://www.ovyon.io/integrations/onboarding",
+  "integration_type": "system",
+  "quality_scale": "internal"
+}

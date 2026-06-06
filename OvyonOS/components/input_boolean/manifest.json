@@ -1,0 +1,8 @@
+{
+  "domain": "input_boolean",
+  "name": "Input Boolean",
+  "codeowners": ["@ovyon/core"],
+  "documentation": "https://www.ovyon.io/integrations/input_boolean",
+  "integration_type": "helper",
+  "quality_scale": "internal"
+}

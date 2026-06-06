@@ -1,0 +1,8 @@
+{
+  "domain": "garage_door",
+  "name": "Garage door",
+  "codeowners": ["@ovyon/core"],
+  "documentation": "https://www.ovyon.io/integrations/garage_door",
+  "integration_type": "system",
+  "quality_scale": "internal"
+}

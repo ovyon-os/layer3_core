@@ -1,0 +1,3 @@
+OvyonOS:
+  # Load packages
+  packages: !include_dir_named integrations

@@ -1,0 +1,8 @@
+{
+  "domain": "door",
+  "name": "Door",
+  "codeowners": ["@ovyon/core"],
+  "documentation": "https://www.ovyon.io/integrations/door",
+  "integration_type": "system",
+  "quality_scale": "internal"
+}

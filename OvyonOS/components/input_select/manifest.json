@@ -1,0 +1,8 @@
+{
+  "domain": "input_select",
+  "name": "Input Select",
+  "codeowners": ["@ovyon/core"],
+  "documentation": "https://www.ovyon.io/integrations/input_select",
+  "integration_type": "helper",
+  "quality_scale": "internal"
+}

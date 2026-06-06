@@ -1,0 +1,9 @@
+{
+  "domain": "webhook",
+  "name": "Webhook",
+  "codeowners": ["@ovyon/core"],
+  "dependencies": ["http"],
+  "documentation": "https://www.ovyon.io/integrations/webhook",
+  "integration_type": "system",
+  "quality_scale": "internal"
+}
