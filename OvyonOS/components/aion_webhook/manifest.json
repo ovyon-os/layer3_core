@@ -1,0 +1,10 @@
+{
+  "domain": "aion_webhook",
+  "name": "AION Intent Webhook",
+  "documentation": "https://github.com/ovyon-os/core",
+  "dependencies": ["http"],
+  "codeowners": ["@ovyon-os"],
+  "iot_class": "local_push",
+  "integration_type": "system",
+  "version": "0.1.0"
+}
